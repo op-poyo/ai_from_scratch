@@ -1,8 +1,8 @@
 # ai_from_scratch
 
-best way to learn is to build, so building from scratch in line with the historical development
+Neural networks built from scratch, in roughly the order they were invented: linear regression up to a CNN and an RNN, in pure Python and then NumPy. The best way to learn is to build.
 
-## path
+## Path
 
 | # | Notebook | What I built | Data |
 |---|----------|--------------|------|
@@ -27,7 +27,7 @@ best way to learn is to build, so building from scratch in line with the histori
 | Learnable CNN | MNIST | **92.25%** test | 11.35% (always guess "1") |
 | Vanilla RNN | Tomorrow's weather (5 classes) from the past week | **59.15%** test | 47.4% (always guess "sun") |
 
-## setup
+## Setup
 
 ```bash
 git clone https://github.com/op-poyo/ai_from_scratch.git
@@ -36,7 +36,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-## datasets
+## Datasets
 The datasets aren't in the repo (`data/` is gitignored), so grab them and put them here:
 
 ```
